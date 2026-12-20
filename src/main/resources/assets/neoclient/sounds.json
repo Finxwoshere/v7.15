@@ -1,0 +1,37 @@
+{
+  "gun.cock": {
+    "sounds": [
+      "neoclient:gun/cock"
+    ]
+  },
+  "gun.draw": {
+    "sounds": [
+      "neoclient:gun/draw"
+    ]
+  },
+  "gun.inspect": {
+    "sounds": [
+      "neoclient:gun/inspect"
+    ]
+  },
+  "gun.equip": {
+    "sounds": [
+      "neoclient:gun/equip"
+    ]
+  },
+  "gun.ak_shoot": {
+    "sounds": [
+      "neoclient:gun/ak_shoot"
+    ]
+  },
+  "gun.ak_cock": {
+    "sounds": [
+      "neoclient:gun/ak_cock"
+    ]
+  },
+  "gun.ak_inspect": {
+    "sounds": [
+      "neoclient:gun/ak_inspect"
+    ]
+  }
+}
